@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4682b4 0%, #b94d8b 50%, #6c5ebf 100%);
+}
+.container {
+    width: fit-content;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #5dade2 0%, #e170b7 50%, #a084ee 100%);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.controls {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+select, button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(1.15);
+    opacity: 0.92;
+}
+
+#BoutonDeconnexion {
+    margin-right: auto;
+    background-color: #6c5ebf;
+    color: #fff;
+}
+
+#BoutonInscription {
+    background-color: #b94d8b;
+    color: #fff;
+}
+
+#BoutonConnexion {
+    background-color: #4682b4;
+    color: #fff;
+}
+
+#BoutonGenerer {
+    background-color: #4682b4;
+    color: #fff;
+}
+
+#BoutonAdmin {
+    background-color: #e170b7;
+    color: #fff;
+}
+
+#BoutonSolution {
+    background-color: #6c5ebf;
+    color: #fff;
+}
+
+#BoutonVitesse {
+    background-color: #b94d8b;
+    color: #fff;
+}
+
+#BoutonEnregistrer {
+    background-color: #a084ee;
+    color: #fff;
+}
+
+#mazeCanvas {
+    border: 1px solid #ccc;
+    margin-top: 20px;
+}
+
+.sidebar {
+    background: linear-gradient(135deg, #4682b4 0%, #b94d8b 50%, #6c5ebf 100%);
+    padding: 18px 12px 18px 18px;
+    border-radius: 8px;
+    min-width: 220px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    margin-top: 110px;
+}
+
+.sidebar button,
+.sidebar select,
+.sidebar label {
+    margin-bottom: 18px !important;
+}

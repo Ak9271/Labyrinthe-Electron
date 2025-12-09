@@ -1,0 +1,56 @@
+html, body {
+    height: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4682b4 0%, #b94d8b 50%, #6c5ebf 100%);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    margin: 60px auto;
+    background: linear-gradient(135deg, #5dade2 0%, #e170b7 50%, #a084ee 100%);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+#BoutonConnexionPage {
+    background-color: #4682b4;
+    color: #fff;
+}
+
+button.retour, button[onclick*="index.html"] {
+    background-color: #a084ee;
+    color: #fff;
+}
+
+button:hover {
+    filter: brightness(1.15);
+    opacity: 0.92;
+}

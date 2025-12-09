@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Generateur de Labyrinthe</title>
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+
+<body>
+    <div id="statusUser" style="margin-bottom:10px;color:#27ae60;font-weight:bold;"></div>
+
+    <div class="container" style="display: flex; flex-direction: row; align-items: flex-start;">
+    <div class="sidebar" style="min-width:220px; margin-right:30px;">
+        <div class="controls" style="flex-direction: column; align-items: stretch;">
+            <button id="BoutonDeconnexion" style="background-color:#aa26aa; color:white; display:none; margin-bottom:10px;">Deconnexion</button>
+            <button id="BoutonInscription" style="background-color:#e622e3; margin-bottom:10px;">Inscription</button>
+            <button id ="BoutonConnexion" style="background-color:#3c6fe7; margin-bottom:10px;">Connexion</button>
+            <button id="BoutonEnregistrer" style="background-color:#1a85b7; margin-bottom:10px;">Enregistrer le labyrinthe</button>
+            <button id="BoutonVoirLabyrinthes" style="background-color:#8e44ad; margin-bottom:10px;">Voir mes labyrinthes</button>
+            <button id="BoutonAdmin" style="margin-bottom:20px;">Admin</button>                                             
+            <label for="difficulte" style="color:white; margin-bottom:5px;">Niveau :</label>
+            <select id="difficulte" style="margin-bottom:10px;">
+                <option value="1">Level 1</option>
+                <option value="2">Level 2</option>
+                <option value="3">Level 3</option>
+                <option value="4">Level 4</option>
+                <option value="5">Level 5</option>
+                <option value="6">Level 6</option>
+                <option value="7">Level 7</option>
+                <option value="8">Level 8</option>
+                <option value="9">Level 9</option>
+                <option value="10">Level 10</option>
+            </select>
+            <label for="mazesize" style="color:white; margin-bottom:5px;">Taille :</label>
+            <select id="mazesize" style="margin-bottom:10px;">
+                <option value="15">Petit</option>
+                <option value="40">Moyen</option>
+                <option value="70">Grand</option>
+            </select>
+            <button id="BoutonGenerer" style="margin-bottom:10px;">Génerer</button>
+            <button id="BoutonSolution" class="speed-btn" style="margin-bottom:10px;">Solution</button>
+            <button id="BoutonVitesse" class="speed-btn" style="margin-bottom:10px;">Vitesse: Normal</button>
+        </div>
+        <div id='message'></div>
+    </div>
+    <div style="flex:1;">
+        <h1 style="color:white;">Generateur de Labyrinthe</h1>
+        <canvas id="mazeCanvas" width="600" height="600"></canvas>
+    </div>
+</div>
+
+    </div>
+    <script src="labyrinth.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', MiseAJourStatus);
+    </script>
+    
+</body>
+</html>

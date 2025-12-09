@@ -1,0 +1,14 @@
+{
+  "name": "electron-app",
+  "version": "1.0.0",
+  "description": "Application Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "electron": "^28.0.0",
+    "sqlite3": "^5.1.7"
+  }
+}
